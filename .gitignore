@@ -9,6 +9,19 @@ data/*
 # Kết quả chạy thử
 out/
 
+# Trọng số model phát hiện (tải riêng, không commit)
+*.pt
+weights/
+
+# Video thô / khung hình trích ra (không commit)
+*.ts
+*.webm
+
+# Cache trung gian của pipeline pre-label
+out/prelabel_cache/
+*_detections.json
+*_lanes.json
+
 # Python
 __pycache__/
 *.pyc
