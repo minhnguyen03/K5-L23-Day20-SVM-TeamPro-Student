@@ -1,0 +1,7 @@
+edge_id,clip_id,frame_range,class_name,issue_description,proposed_handling,status
+EC-01,clip_086,0-49,lane,"Ánh sáng ban đêm và đèn pha chiếu mạnh làm nhòe ranh giới vạch kẻ làn đường, khó xác định kiểu vạch liền hay đứt","Gán polyline phần nhìn thấy rõ; đặt loai_vach=unknown nếu không đủ căn cứ phân biệt solid/dashed",proposed_CR
+EC-02,clip_086,0-49,traffic_sign,"Đèn pha ban đêm phản xạ gây lóa mặt biển báo giao thông, không đọc rõ ký hiệu để phân nhóm","Giữ bbox ôm sát viền biển báo; đặt nhom_bien=unknown thay vì đoán theo ngữ cảnh",proposed_CR
+EC-03,clip_086,15-30,lane,"Vạch kẻ đường bị xe máy/ô tô che khuất ở giữa tạo thành 2 đoạn rời trên cùng một frame","Vẽ 2 polyline bám sát hai phần nhìn thấy (không vẽ đè lên xe) và dùng Group (G) hoặc Merge (M) để giữ thống nhất thực thể",proposed_CR
+EC-04,all_clips,0-49,lane,"Vạch kẻ đường bị mờ, bong tróc hoặc đứt đoạn dài tại giao lộ lớn, khó phân biệt dashed hay unknown","Nếu nhận diện được chu kỳ đứt đoạn đều thì gán dashed; nếu mất nét quá 70% hoặc không rõ quy luật thì gán unknown",proposed_CR
+EC-05,all_clips,0-49,traffic_sign,"Biển báo phụ gắn chung trụ với biển chính hoặc biển nằm nghiêng góc hẹp khó xác định nhóm biển","Gán bbox riêng cho từng biển nếu tách biệt hình học; đặt nhom_bien=unknown nếu góc nghiêng làm mất thông tin nhận diện",proposed_CR
+EC-06,all_clips,0-49,road_curb,"Bó vỉa thấp hoặc trùng màu với mặt nhựa đường vào buổi tối/trời âm u, ranh giới không rõ nét","Chỉ kéo polyline trên đoạn thấy rõ mép bó vỉa; đặt loai_bo=unknown khi mất ranh giới phân tách mặt đường",proposed_CR
